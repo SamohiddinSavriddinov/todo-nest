@@ -2,11 +2,10 @@ import { BadRequestException, Injectable } from "@nestjs/common";
 
 @Injectable()
 export class AppService {
-  private todos: {
-    id: number;
-    title: string;
-    completed: boolean;
-  }[] = [];
+  private todos = [
+    { id: 1, title: "Kitob oqish", completed: false },
+    { id: 2, title: "Dars qilish", completed: false },
+  ];
 
   getTodos() {
     return {
